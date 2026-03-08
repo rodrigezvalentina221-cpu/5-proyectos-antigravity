@@ -1,0 +1,135 @@
+@import 'tailwindcss';
+
+:root {
+ --sidebar-width: 260px;
+ --sidebar-collapsed-width: 80px;
+}
+
+body {
+ @apply bg-slate-50 text-slate-900 font-sans;
+ margin: 0;
+}
+
+/* Custom Animations */
+@keyframes fadeIn {
+ from {
+  opacity: 0;
+  transform: translateY(15px);
+ }
+ to {
+  opacity: 1;
+  transform: translateY(0);
+ }
+}
+
+@keyframes slideInRight {
+ from {
+  transform: translateX(20px);
+  opacity: 0;
+ }
+ to {
+  transform: translateX(0);
+  opacity: 1;
+ }
+}
+
+@keyframes scaleUp {
+ from {
+  transform: scale(0.95);
+  opacity: 0;
+ }
+ to {
+  transform: scale(1);
+  opacity: 1;
+ }
+}
+
+@keyframes pulse-soft {
+ 0%,
+ 100% {
+  opacity: 1;
+ }
+ 50% {
+  opacity: 0.7;
+ }
+}
+
+.animate-fade-in {
+ animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in {
+ animation: slideInRight 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+ animation: scaleUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-soft {
+ animation: pulse-soft 2s infinite ease-in-out;
+}
+
+/* Glassmorphism Classes */
+.glass {
+ @apply bg-white/70 backdrop-blur-xl border border-white/30 shadow-[0_8px_32px_0_rgba(31,38,135,0.07)];
+}
+
+.glass-dark {
+ @apply bg-slate-900/40 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
+}
+
+/* Transiciones Suaves */
+* {
+ @apply transition-colors duration-200;
+}
+
+.stagger-1 {
+ animation-delay: 0.1s;
+}
+.stagger-2 {
+ animation-delay: 0.2s;
+}
+.stagger-3 {
+ animation-delay: 0.3s;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+ :root {
+  --sidebar-width: 0px;
+ }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+ width: 6px;
+}
+::-webkit-scrollbar-track {
+ @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+ @apply bg-slate-200 rounded-full hover:bg-slate-300;
+}
+
+/* Project Identities */
+.theme-media {
+ --primary: #3b82f6;
+ --bg: #f8fafc;
+}
+.theme-social {
+ --primary: #10b981;
+ --bg: #ffffff;
+}
+.theme-escolar {
+ --primary: #a855f7;
+ --bg: #0f172a;
+}
+.theme-radar {
+ --primary: #6366f1;
+ --bg: #f5f5f4;
+}
+.theme-icfes {
+ --primary: #f97316;
+ --bg: #000000;
+}

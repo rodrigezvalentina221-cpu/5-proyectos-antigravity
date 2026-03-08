@@ -1,0 +1,118 @@
+export const mockData = {
+ studentName: 'Camilo Andres',
+ grade: '11-A',
+ socialHours: {
+  completed: 52,
+  target: 80,
+  monthlyProgress: [
+   { month: 'Feb', hours: 14 },
+   { month: 'Mar', hours: 18 },
+   { month: 'Apr', hours: 10 },
+   { month: 'May', hours: 10 },
+  ],
+  entities: [
+   'Biblioteca Pública Virgilio Barco',
+   'Cruz Roja Colombiana',
+   'Fundación Pies Descalzos',
+   'Jardín Botánico',
+  ],
+  mostFrequentEntity: 'Biblioteca Pública Virgilio Barco',
+ },
+ mediaTecnica: {
+  requirements: [
+   {
+    id: 1,
+    name: 'Documentación de requerimientos',
+    status: 'Completado',
+    deadline: '2026-03-20',
+   },
+   {
+    id: 2,
+    name: 'Diseño de base de datos',
+    status: 'En Proceso',
+    deadline: '2026-04-10',
+   },
+   {
+    id: 3,
+    name: 'Implementación de proyecto PHP/JS',
+    status: 'Pendiente',
+    deadline: '2026-05-15',
+   },
+  ],
+  tasks: [
+   {
+    id: 1,
+    title: 'Investigar API de Google Maps',
+    status: 'Idea',
+    assignee: 'Camilo',
+   },
+   {
+    id: 2,
+    title: 'Crear prototipo en Figma',
+    status: 'En Desarrollo',
+    assignee: 'Laura',
+   },
+   {
+    id: 3,
+    title: 'Revisión técnica de arquitectura',
+    status: 'Revisión Profesor',
+    assignee: 'Profe Jose',
+   },
+   {
+    id: 4,
+    title: 'Sustentación del Proyecto',
+    status: 'Entregado',
+    assignee: 'Camilo Andres',
+   },
+  ],
+ },
+ universities: [
+  {
+   name: 'Universidad Nacional de Colombia',
+   approach: 'Investigación / Técnica',
+   priceRange: 'Bajo',
+   strengths: 'Excelencia académica, Prestigio nacional, Bajo costo.',
+   weaknesses: 'Examen de admisión muy competitivo.',
+  },
+  {
+   name: 'Universidad de los Andes',
+   approach: 'Innovación / Liderazgo',
+   priceRange: 'Alto',
+   strengths: 'Recursos tecnológicos de punta, Red de contactos global.',
+   weaknesses: 'Costo por semestre muy elevado.',
+  },
+  {
+   name: 'Pontificia Univ. Javeriana',
+   approach: 'Integral / Humanista',
+   priceRange: 'Medio-Alto',
+   strengths: 'Excelentes laboratorios, Enfoque interdisciplinario.',
+   weaknesses: 'Procesos administrativos lentos.',
+  },
+  {
+   name: 'Universidad de Antioquia',
+   approach: 'Regional / Científico',
+   priceRange: 'Bajo',
+   strengths: 'Liderazgo en ingeniería, Proyectos de impacto social.',
+   weaknesses: 'Eventuales paros estudiantiles.',
+  },
+  {
+   name: 'Universidad EAFIT',
+   approach: 'Empresarial / Práctico',
+   priceRange: 'Alto',
+   strengths: 'Fuerte conexión con la industria, Campus moderno.',
+   weaknesses: 'Enfoque menos teórico.',
+  },
+ ],
+ icfesPlan: [
+  { day: 1, task: 'Simulacro Matemáticas - sesión 1', focus: 'Tiempo' },
+  { day: 2, task: 'Lectura Crítica - Tipos de texto', focus: 'Comprensión' },
+  { day: 3, task: 'Ciencias Naturales - Biología', focus: 'Conceptos' },
+  { day: 4, task: 'Sociales y Ciudadana', focus: 'Análisis' },
+  { day: 5, task: 'Inglés - Vocabulario', focus: 'Memoria' },
+  { day: 6, task: 'Matemáticas - Geometría', focus: 'Lógica' },
+  { day: 7, task: 'Repaso General', focus: 'Síntesis' },
+  { day: 8, task: 'Simulacro Completo', focus: 'Resistencia' },
+  { day: 9, task: 'Análisis de Errores', focus: 'Mejora' },
+  { day: 10, task: 'Descanso y Mentalización', focus: 'Calma' },
+ ],
+}
